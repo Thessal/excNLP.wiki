@@ -7,3 +7,8 @@ https://en.wikipedia.org/wiki/Streaming_algorithm
 
 
 Incremental train must be possible.
+
+
+https://github.com/google/sentencepiece/issues/121
+https://github.com/google/sentencepiece/issues/323
+https://github.com/google/sentencepiece/issues/444
