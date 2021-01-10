@@ -18,3 +18,9 @@ https://github.com/google/sentencepiece/issues/444
 72305492 sentence, 3092592291 chars, 489 alphabets 
 hangs after trainer_interface.cc(511) Done! preprocessed 721... sentences.
 64GB ram, 16thread
+
+---
+10M, 427298602, 16thread
+19.1G
+3820M EM training 
+--> 30M seems good for 64G MEM, but check NFKD NFKC NFD... normalizer and denormalizers
