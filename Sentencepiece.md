@@ -12,3 +12,8 @@ Incremental train must be possible.
 https://github.com/google/sentencepiece/issues/121
 https://github.com/google/sentencepiece/issues/323
 https://github.com/google/sentencepiece/issues/444
+
+
+---
+72305492 sentence, 3092592291 chars, 489 alphabets 
+hangs after trainer_interface.cc(511) Done! preprocessed 721... sentences.
