@@ -28,3 +28,6 @@ hangs after trainer_interface.cc(511) Done! preprocessed 721... sentences.
 --
 30M, 1282322721, 16thread
 56.6G
+
+--
+Consider using zmem
