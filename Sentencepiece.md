@@ -24,3 +24,7 @@ hangs after trainer_interface.cc(511) Done! preprocessed 721... sentences.
 19.1G
 3820M EM training 
 --> 30M seems good for 64G MEM, but check NFKD NFKC NFD... normalizer and denormalizers
+
+--
+30M, 1282322721, 16thread
+56.6G
